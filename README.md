@@ -2,7 +2,7 @@ StudentWell: Student Mental Health Database Management System
 
 A web application built with Python Streamlit and the Python DB-API that performs Create, Read, Update and Delete (CRUD) operations on student mental-health records. The same application works with both a SQLite and a MySQL database, selectable from the sidebar.
 
-Live app:  https://github.com/cryogunner/student-wellness-db.git
+Live app:  https://streamlit.io/cloud
  Repository: https://github.com/cryogunner/student-wellness-db.git
  
 Features
